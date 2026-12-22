@@ -1,0 +1,381 @@
+{
+  "run_id": "2026-12-23",
+  "updated_at": "2026-12-23T00:37:07.283699+08:00",
+  "timezone": "Asia/Shanghai",
+  "strategy": {
+    "name": "示例：温和动量筛选",
+    "version": "0.1.0",
+    "max_results": 30,
+    "exclude_prefixes": [
+      "4",
+      "8"
+    ],
+    "filters": {
+      "min_close": 3.0,
+      "min_amount_thousand_yuan": 100000,
+      "min_pct_chg": 0.5,
+      "max_pct_chg": 7.0,
+      "min_price_position": 0.55
+    }
+  },
+  "source": "新浪财经全市场实时行情（研究展示）",
+  "status": "SUCCESS",
+  "total_scanned": 5220,
+  "market_weather": {
+    "status": "READY",
+    "label": "空仓",
+    "reason": "三大指数均跌破20日均线，且涨跌比小于1:1",
+    "rising": 1047,
+    "falling": 4078,
+    "ratio": 0.26,
+    "indexes": [
+      {
+        "code": "000001.SH",
+        "name": "上证指数",
+        "close": 3603.06,
+        "ma20": 3617.03,
+        "above_ma20": false
+      },
+      {
+        "code": "399001.SZ",
+        "name": "深证成指",
+        "close": 10621.37,
+        "ma20": 10738.49,
+        "above_ma20": false
+      },
+      {
+        "code": "399006.SZ",
+        "name": "创业板指",
+        "close": 2284.84,
+        "ma20": 2354.75,
+        "above_ma20": false
+      }
+    ]
+  },
+  "hot_sectors": {
+    "status": "READY",
+    "rule": "行业板块涨幅前5；板块内涨停个股不少于3只",
+    "top_boards": [
+      {
+        "board_code": "BK1341",
+        "name": "房产租赁经纪",
+        "pct_chg": 6.19,
+        "leader": "我爱我家",
+        "up_count": 2,
+        "down_count": 0,
+        "limit_up_count": 0
+      },
+      {
+        "board_code": "BK1583",
+        "name": "零食",
+        "pct_chg": 4.19,
+        "leader": "良品铺子",
+        "up_count": 10,
+        "down_count": 0,
+        "limit_up_count": 2
+      },
+      {
+        "board_code": "BK1626",
+        "name": "稀土",
+        "pct_chg": 2.77,
+        "leader": "北方稀土",
+        "up_count": 4,
+        "down_count": 0,
+        "limit_up_count": 0
+      },
+      {
+        "board_code": "BK1281",
+        "name": "休闲食品",
+        "pct_chg": 2.55,
+        "leader": "良品铺子",
+        "up_count": 19,
+        "down_count": 3,
+        "limit_up_count": 2
+      },
+      {
+        "board_code": "BK1623",
+        "name": "钼",
+        "pct_chg": 2.22,
+        "leader": "金钼股份",
+        "up_count": 3,
+        "down_count": 0,
+        "limit_up_count": 0
+      }
+    ],
+    "mainlines": [],
+    "reason": "按板块涨幅排序，并以涨停数量确认资金共识",
+    "selected_stocks": []
+  },
+  "stocks": [
+    {
+      "ts_code": "688697.SH",
+      "name": "—",
+      "close": 12.83,
+      "pct_chg": 6.92,
+      "amount_yuan": 261212026,
+      "price_position": 0.896,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "688010.SH",
+      "name": "—",
+      "close": 25.8,
+      "pct_chg": 6.83,
+      "amount_yuan": 239721710,
+      "price_position": 0.855,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "000678.SZ",
+      "name": "—",
+      "close": 20.05,
+      "pct_chg": 6.65,
+      "amount_yuan": 3193293355,
+      "price_position": 0.711,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "603348.SH",
+      "name": "—",
+      "close": 14.3,
+      "pct_chg": 6.64,
+      "amount_yuan": 127585234,
+      "price_position": 0.877,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "301141.SZ",
+      "name": "—",
+      "close": 40.64,
+      "pct_chg": 6.61,
+      "amount_yuan": 431490069,
+      "price_position": 0.684,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "002559.SZ",
+      "name": "—",
+      "close": 8.11,
+      "pct_chg": 6.43,
+      "amount_yuan": 596771505,
+      "price_position": 0.654,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "002320.SZ",
+      "name": "—",
+      "close": 6.14,
+      "pct_chg": 6.23,
+      "amount_yuan": 634598596,
+      "price_position": 0.771,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "000837.SZ",
+      "name": "—",
+      "close": 11.55,
+      "pct_chg": 6.16,
+      "amount_yuan": 1142929405,
+      "price_position": 0.607,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "002582.SZ",
+      "name": "—",
+      "close": 10.35,
+      "pct_chg": 6.15,
+      "amount_yuan": 544558825,
+      "price_position": 0.644,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "605188.SH",
+      "name": "—",
+      "close": 12.22,
+      "pct_chg": 6.08,
+      "amount_yuan": 404385283,
+      "price_position": 0.712,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "603786.SH",
+      "name": "—",
+      "close": 40.25,
+      "pct_chg": 6.06,
+      "amount_yuan": 210612213,
+      "price_position": 0.867,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "605318.SH",
+      "name": "—",
+      "close": 94.3,
+      "pct_chg": 5.59,
+      "amount_yuan": 311383150,
+      "price_position": 0.66,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "605133.SH",
+      "name": "—",
+      "close": 27.94,
+      "pct_chg": 5.51,
+      "amount_yuan": 683230660,
+      "price_position": 0.622,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "688157.SH",
+      "name": "—",
+      "close": 17.66,
+      "pct_chg": 5.43,
+      "amount_yuan": 116953406,
+      "price_position": 0.579,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "603596.SH",
+      "name": "—",
+      "close": 21.63,
+      "pct_chg": 5.41,
+      "amount_yuan": 1057696946,
+      "price_position": 0.717,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "301137.SZ",
+      "name": "—",
+      "close": 28.5,
+      "pct_chg": 5.4,
+      "amount_yuan": 390586137,
+      "price_position": 0.698,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "000566.SZ",
+      "name": "—",
+      "close": 3.95,
+      "pct_chg": 5.05,
+      "amount_yuan": 629832061,
+      "price_position": 0.641,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "688137.SH",
+      "name": "—",
+      "close": 132.48,
+      "pct_chg": 4.94,
+      "amount_yuan": 1363932105,
+      "price_position": 0.765,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "600111.SH",
+      "name": "—",
+      "close": 34.98,
+      "pct_chg": 4.89,
+      "amount_yuan": 3406237408,
+      "price_position": 0.861,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "000888.SZ",
+      "name": "—",
+      "close": 17.26,
+      "pct_chg": 4.86,
+      "amount_yuan": 2676229265,
+      "price_position": 0.667,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "002277.SZ",
+      "name": "—",
+      "close": 5.46,
+      "pct_chg": 4.8,
+      "amount_yuan": 134994221,
+      "price_position": 0.714,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "300748.SZ",
+      "name": "—",
+      "close": 26.18,
+      "pct_chg": 4.76,
+      "amount_yuan": 1556428474,
+      "price_position": 0.743,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "300866.SZ",
+      "name": "—",
+      "close": 127.7,
+      "pct_chg": 4.76,
+      "amount_yuan": 622218933,
+      "price_position": 0.785,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "603071.SH",
+      "name": "—",
+      "close": 12.86,
+      "pct_chg": 4.64,
+      "amount_yuan": 113596257,
+      "price_position": 0.571,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "300086.SZ",
+      "name": "—",
+      "close": 5.65,
+      "pct_chg": 4.63,
+      "amount_yuan": 635131625,
+      "price_position": 0.582,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "301216.SZ",
+      "name": "—",
+      "close": 16.09,
+      "pct_chg": 4.55,
+      "amount_yuan": 549968314,
+      "price_position": 0.652,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "001219.SZ",
+      "name": "—",
+      "close": 16.58,
+      "pct_chg": 4.47,
+      "amount_yuan": 526140525,
+      "price_position": 0.767,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "301421.SZ",
+      "name": "—",
+      "close": 83.24,
+      "pct_chg": 4.42,
+      "amount_yuan": 981175336,
+      "price_position": 0.698,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "000568.SZ",
+      "name": "—",
+      "close": 90.5,
+      "pct_chg": 4.41,
+      "amount_yuan": 1535217001,
+      "price_position": 0.972,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    },
+    {
+      "ts_code": "301398.SZ",
+      "name": "—",
+      "close": 50.08,
+      "pct_chg": 4.38,
+      "amount_yuan": 518620002,
+      "price_position": 0.682,
+      "reason": "满足价格、成交额、涨幅和日内强度阈值"
+    }
+  ]
+}
